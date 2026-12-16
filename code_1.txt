@@ -4,8 +4,8 @@ using namespace std;
 int main() {
 SetConsoleCP(1251);
 SetConsoleOutputCP(1251);
-int N, sum = 0;
-cin>>N;
+int x, sum = 0;
+cin>>x;
 cout << "Сумма числа" << N <<"и предыдущих 15 чисел
 равна:" << sum << endl;
 
